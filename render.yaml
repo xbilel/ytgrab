@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ytgrab
+    runtime: docker
+    plan: free
+    autoDeploy: true
